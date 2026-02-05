@@ -1,0 +1,36 @@
+{
+  "atm_metadata": {
+    "location": "North_Branch_001",
+    "last_maintenance": "2025-12-10",
+    "firmware_version": "3.2.1"
+  },
+  "accounts": {
+    "users": [
+      {
+        "id": "USER_99",
+        "pin": "1234",
+        "name": "John Doe",
+        "balance": 1500.00,
+        "currency": "USD"
+      },
+      {
+        "id": "USER_100",
+        "pin": "5678",
+        "name": "Jane Smith",
+        "balance": 2450.75,
+        "currency": "USD"
+      }
+    ],
+    "technicians": [
+      {
+        "id": "TECH_01",
+        "pin": "0000",
+        "access_level": "view_only"
+      }
+    ]
+  },
+  "hardware_thresholds": {
+    "low_ink_warning": 20,
+    "low_paper_warning": 15
+  }
+}
